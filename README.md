@@ -5,7 +5,7 @@
 
 ---
 
-## 👥 Group Members & Contributions
+##  Group Members & Contributions
 
 | Sr. | Roll Number | Name | Section | Contributions |
 |-----|-------------|------|---------|---------------|
@@ -44,7 +44,7 @@ Then open [http://127.0.0.1:8000](http://127.0.0.1:8000) in your browser. The ev
 
 ---
 
-## 🔑 Test Logins & Gestures (Demo Guide)
+## Test Logins & Gestures (Demo Guide)
 
 | Credential / Gesture | Value | What It Does |
 |----------------------|-------|--------------|
@@ -91,7 +91,7 @@ Then open [http://127.0.0.1:8000](http://127.0.0.1:8000) in your browser. The ev
 
 ---
 
-## 🔒 Security & Secrets Declaration
+## Security & Secrets Declaration
 - **No passwords, API keys, or production credentials** are committed to this repository.
 - Server configuration uses environment variables (`HAVEN_PORT`, `HAVEN_DB_PATH`, `HAVEN_SECRET` — see `.env.example`), with `.env` and `haven.db` excluded in `.gitignore`.
 - User PINs are hashed with **PBKDF2-HMAC-SHA256** and a per-user random salt before storage.
