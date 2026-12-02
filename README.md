@@ -15,7 +15,7 @@
 
 ---
 
-## 🚀 How to Install and Run
+##  How to Install and Run
 
 Haven uses a **zero-dependency Python 3 + SQLite backend** (`server.py`) paired with an **HTML5 / CSS3 / ES6 JavaScript front end** matching the Android `360 × 800` frame.
 
